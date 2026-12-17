@@ -3,31 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700;900&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
 <meta name="robots" content="noindex">
 <title>Update My Info | Waters Mechanical, Inc.</title>
-<link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/">Waters <span>Mechanical</span>, Inc.</a>
-  <nav><a href="/employees/">Employees</a></nav>
-</div></header>
+<div class="util"><div class="wrap">
+  <a href="tel:+19126542829">Call (912) 654-2829</a>
+  <span><a href="/#projects">Projects</a><a href="/#careers">Careers</a><a href="/#licensed">Licensing</a><a href="/#contact">Contact</a></span>
+</div></div>
+<div class="mainnav"><div class="wrap">
+  <a href="/" aria-label="Waters Mechanical, Inc. home"><img src="/images/waters-logo-white.png" alt="Waters Mechanical"></a>
+  <nav><a href="/">Home</a><a href="/#about">About</a><a href="/#services">Services</a><a href="/#projects">Projects</a><a href="/employees/" class="on">Employees</a></nav>
+</div></div>
 
-<div class="page-head"><div class="wrap">
+<div class="banner"><div class="wrap"><div class="crumbs"><a href="/employees/">Employees</a> &rsaquo; Update my info</div>
+  <span class="tag">Employee resources</span>
   <h1>Update my info</h1>
-  <p>Change your tax withholding, direct deposit or address from home.</p>
+  <p>Change your tax withholding, direct deposit, address or emergency contact from home.</p>
 </div></div>
 
 <section><div class="wrap">
   <h2>Fill out and sign online</h2>
-  <p>Update your federal (W-4) or Georgia (G-4) tax withholding, your direct deposit, or your address and emergency contact. Sign with your finger and it goes straight to the office.</p>
+  <p class="lead">Update your federal (W-4) or Georgia (G-4) withholding, your direct deposit, or your address and emergency contact. Sign with your finger and it goes straight to the office. Changes take effect on the next payroll after the office receives your form.</p>
   <div data-upload></div>
-  <h2 style="margin-top:40px">Prefer paper?</h2>
-  <p>Print a form, fill it out, and hand it to the office: <a href="https://www.irs.gov/forms-pubs/about-form-w-4">W-4</a>, <a href="https://dor.georgia.gov/form-g-4-employee-withholding">G-4</a>, <a href="/forms/direct-deposit.pdf">direct deposit</a>, <a href="/forms/employee-info-change.pdf">address and contact</a>.</p>
-  <p style="color:#475569">Changes take effect on the next payroll after the office receives your form. <strong>Don't email or text forms with your Social Security number or bank details.</strong> Questions? Call <a href="tel:+19126542829">(912) 654-2829</a>.</p>
 </div></section>
 
-<footer><div class="wrap">&copy; <span id="y"></span> Waters Mechanical, Inc. &middot; <a href="/employees/">Employee resources</a></div></footer>
+<section class="soft"><div class="wrap">
+  <h2>Prefer paper?</h2>
+  <p class="lead">Print a form, fill it out and hand it to the office. Don't email or text forms with your Social Security number or bank details.</p>
+  <div class="grid">
+    <a class="card" href="https://www.irs.gov/forms-pubs/about-form-w-4"><h3>Form W-4</h3><p>Federal tax withholding, from the IRS.</p><span class="go">Get the W-4 &rarr;</span></a>
+    <a class="card" href="https://dor.georgia.gov/form-g-4-employee-withholding"><h3>Form G-4</h3><p>Georgia tax withholding, from the Department of Revenue.</p><span class="go">Get the G-4 &rarr;</span></a>
+    <a class="card" href="/forms/direct-deposit.pdf"><h3>Direct deposit</h3><p>Attach a voided check or bank letter.</p><span class="go">Download PDF &rarr;</span></a>
+    <a class="card" href="/forms/employee-info-change.pdf"><h3>Address &amp; contact</h3><p>Address, phone and emergency contact.</p><span class="go">Download PDF &rarr;</span></a>
+  </div>
+</div></section>
+
+<div class="help"><div class="wrap">
+  <div><h3>Questions about pay, hours or paperwork?</h3><p>Call the office, Monday through Friday.</p></div>
+  <a class="btn" href="tel:+19126542829">Call (912) 654-2829</a>
+</div></div>
+
+<footer><div class="wrap">
+  <span>&copy; <span id="y">2026</span> Waters Mechanical, Inc. &middot; Licensed &amp; bonded Georgia Mechanical and General Contractor &middot; <a href="/employees/">Employee resources</a></span>
+  <span>Office: 802 Walter L Dasher Road, Glennville, GA 30427 &middot; Mail: PO Box 23, Glennville, GA 30427 &middot; <a href="tel:+19126542829">(912) 654-2829</a></span>
+</div></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
 <script src="/employees/upload.js"></script>
 </body>
